@@ -68,9 +68,12 @@ export function Stack() {
 
                 <div className="mt-16 grid gap-4 md:grid-cols-2">
                     {skillGroups.map((group, index) => {
-                        const Icon = groupIcons[group.icon as keyof typeof groupIcons];
+                        const Icon =
+                            groupIcons[group.icon as keyof typeof groupIcons];
                         const accent =
-                            accentStyles[group.accent as keyof typeof accentStyles];
+                            accentStyles[
+                                group.accent as keyof typeof accentStyles
+                            ];
 
                         return (
                             <Reveal key={group.title} delay={index * 80}>
@@ -91,14 +94,17 @@ export function Stack() {
                                         <div>
                                             <span className="pf-icon-box">
                                                 <Icon
-                                                    className={cn('h-5 w-5', accent.icon)}
+                                                    className={cn(
+                                                        'h-5 w-5',
+                                                        accent.icon,
+                                                    )}
                                                 />
                                             </span>
                                             <h3 className="mt-5 font-display text-lg font-semibold text-slate-100">
                                                 {group.title}
                                             </h3>
                                         </div>
-                                        <span className="font-mono text-[10px] tracking-[0.2em] text-slate-600">
+                                        <span className="font-mono text-[10px] tracking-[0.2em] text-slate-400">
                                             0{index + 1}
                                         </span>
                                     </div>
@@ -135,7 +141,7 @@ export function Stack() {
                                 {techMarquee.map((tech) => (
                                     <span
                                         key={`${track}-${tech}`}
-                                        className="flex items-center gap-3 font-mono text-xs tracking-[0.14em] whitespace-nowrap text-slate-500 uppercase"
+                                        className="flex items-center gap-3 font-mono text-xs tracking-[0.14em] whitespace-nowrap text-slate-400 uppercase"
                                     >
                                         <span className="h-1 w-1 rounded-full bg-cyan-400/60" />
                                         {tech}

@@ -25,12 +25,12 @@ export function SectionHeading({
                 className,
             )}
         >
-            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.3em] text-slate-500 uppercase">
+            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.3em] text-slate-400 uppercase">
                 <span className="text-cyan-300/80">{index}</span>
                 <span className="h-px w-8 bg-gradient-to-r from-cyan-400/60 to-transparent" />
                 <span>{eyebrow}</span>
             </div>
-            <h2 className="font-display max-w-3xl text-4xl leading-[1.05] font-semibold tracking-[-0.03em] text-slate-100 sm:text-5xl">
+            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] font-semibold tracking-[-0.03em] text-slate-100 sm:text-5xl">
                 {title}
             </h2>
             {description && (

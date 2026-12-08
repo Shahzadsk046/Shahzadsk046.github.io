@@ -32,20 +32,20 @@ function ProfileTerminal() {
                     <span className="h-2.5 w-2.5 rounded-full bg-rose-400/70" />
                     <span className="h-2.5 w-2.5 rounded-full bg-amber-300/70" />
                     <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/70" />
-                    <span className="ml-2 font-mono text-[10px] tracking-[0.18em] text-slate-500 uppercase">
+                    <span className="ml-2 font-mono text-[10px] tracking-[0.18em] text-slate-400 uppercase">
                         profile.json
                     </span>
                 </div>
 
                 <pre className="overflow-x-auto p-5 font-mono text-[11.5px] leading-6 sm:text-xs">
                     <code>
-                        <span className="text-slate-500">{'{'}</span>
+                        <span className="text-slate-400">{'{'}</span>
                         {profileSnippet.map((line) => (
                             <span key={line.key} className="block pl-4">
                                 <span className="text-cyan-300/90">
                                     &quot;{line.key}&quot;
                                 </span>
-                                <span className="text-slate-500">: </span>
+                                <span className="text-slate-400">: </span>
                                 <span
                                     className={
                                         line.key === 'status'
@@ -55,10 +55,10 @@ function ProfileTerminal() {
                                 >
                                     {line.value}
                                 </span>
-                                <span className="text-slate-500">,</span>
+                                <span className="text-slate-400">,</span>
                             </span>
                         ))}
-                        <span className="text-slate-500">{'}'}</span>
+                        <span className="text-slate-400">{'}'}</span>
                     </code>
                 </pre>
 
@@ -116,15 +116,18 @@ export function About() {
                                 const Icon = principleIcons[index];
 
                                 return (
-                                    <Reveal key={principle.title} delay={index * 90}>
+                                    <Reveal
+                                        key={principle.title}
+                                        delay={index * 90}
+                                    >
                                         <div className="pf-panel pf-panel-hover h-full rounded-xl p-4">
-                                            <span className="pf-icon-box mb-4 h-9 w-9 !rounded-lg">
+                                            <span className="pf-icon-box mb-4 h-9 w-9 rounded-lg!">
                                                 <Icon className="h-4 w-4" />
                                             </span>
                                             <h3 className="text-sm font-semibold text-slate-100">
                                                 {principle.title}
                                             </h3>
-                                            <p className="mt-2 text-xs leading-6 text-slate-500">
+                                            <p className="mt-2 text-xs leading-6 text-slate-400">
                                                 {principle.description}
                                             </p>
                                         </div>
@@ -152,7 +155,7 @@ export function About() {
                                     suffix={stat.suffix}
                                 />
                             </p>
-                            <p className="mt-2 font-mono text-[10px] tracking-[0.2em] text-slate-500 uppercase">
+                            <p className="mt-2 font-mono text-[10px] tracking-[0.2em] text-slate-400 uppercase">
                                 {stat.label}
                             </p>
                         </Reveal>

@@ -280,7 +280,10 @@ export function ParticleField({ className }: { className?: string }) {
             canvas.height = Math.max(1, Math.round(height * dpr));
             context.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-            const count = Math.min(64, Math.max(24, Math.round((width * height) / 18000)));
+            const count = Math.min(
+                64,
+                Math.max(24, Math.round((width * height) / 18000)),
+            );
 
             particles = Array.from({ length: count }, () => ({
                 x: Math.random() * width,
@@ -297,7 +300,13 @@ export function ParticleField({ className }: { className?: string }) {
 
             for (const particle of particles) {
                 context.beginPath();
-                context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+                context.arc(
+                    particle.x,
+                    particle.y,
+                    particle.radius,
+                    0,
+                    Math.PI * 2,
+                );
                 context.fillStyle = `hsla(${particle.hue}, 90%, 72%, 0.55)`;
                 context.fill();
             }
@@ -373,7 +382,10 @@ export function ParticleField({ className }: { className?: string }) {
     return (
         <canvas
             ref={canvasRef}
-            className={cn('pointer-events-none absolute inset-0 h-full w-full', className)}
+            className={cn(
+                'pointer-events-none absolute inset-0 h-full w-full',
+                className,
+            )}
             aria-hidden="true"
         />
     );

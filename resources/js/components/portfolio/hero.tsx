@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Building2, Download, MapPin } from 'lucide-react';
+import { ArrowDown, Building2, Download, MapPin } from 'lucide-react';
 import { BrowserFrame } from '@/components/portfolio/browser-frame';
 import {
     ParticleField,
@@ -28,7 +28,7 @@ function HeroVisual() {
 
             <TiltCard className="relative z-10" strength={6}>
                 <BrowserFrame
-                    src="/images/projects/thumbs/crm-dashboard.jpg"
+                    src="images/projects/thumbs/crm-dashboard.jpg"
                     alt="NatureTech CRM dashboard built by Shehzad Khan"
                     url="crm.naturetech.ltd/dashboard"
                     loading="eager"
@@ -42,7 +42,7 @@ function HeroVisual() {
                 strength={12}
             >
                 <BrowserFrame
-                    src="/images/projects/thumbs/portal-pos.jpg"
+                    src="images/projects/thumbs/portal-pos.jpg"
                     alt="Digitex POS sale screen"
                     url="portal.naturetech.ltd/pos"
                     imageClassName="aspect-[16/10] object-cover object-top"
@@ -53,7 +53,10 @@ function HeroVisual() {
                 <div className="pf-chip">
                     <span
                         className="pf-chip-dot"
-                        style={{ background: '#ff2d20', boxShadow: '0 0 10px #ff2d20' }}
+                        style={{
+                            background: '#ff2d20',
+                            boxShadow: '0 0 10px #ff2d20',
+                        }}
                     />
                     Laravel
                 </div>
@@ -66,7 +69,10 @@ function HeroVisual() {
                 <div className="pf-chip">
                     <span
                         className="pf-chip-dot"
-                        style={{ background: '#61dafb', boxShadow: '0 0 10px #61dafb' }}
+                        style={{
+                            background: '#61dafb',
+                            boxShadow: '0 0 10px #61dafb',
+                        }}
                     />
                     React 19
                 </div>
@@ -79,14 +85,17 @@ function HeroVisual() {
                 <div className="pf-chip">
                     <span
                         className="pf-chip-dot"
-                        style={{ background: '#bef264', boxShadow: '0 0 10px #bef264' }}
+                        style={{
+                            background: '#bef264',
+                            boxShadow: '0 0 10px #bef264',
+                        }}
                     />
                     6 tax integrations
                 </div>
             </div>
 
             <div className="absolute -bottom-16 left-1/2 -translate-x-1/2 lg:hidden">
-                <div className="flex items-center gap-2 font-mono text-[10px] tracking-[0.2em] text-slate-500 uppercase">
+                <div className="flex items-center gap-2 font-mono text-[10px] tracking-[0.2em] text-slate-400 uppercase">
                     <span className="h-1.5 w-1.5 rounded-full bg-cyan-300" />
                     production systems
                 </div>
@@ -102,7 +111,10 @@ export function Hero() {
             className="pf-noise relative flex min-h-screen items-center overflow-hidden pt-32 pb-24"
         >
             <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_70%_60%_at_50%_-10%,rgba(34,211,238,0.14),transparent_60%)]" />
-            <div className="pf-grid-bg absolute inset-0 -z-10" aria-hidden="true" />
+            <div
+                className="pf-grid-bg absolute inset-0 -z-10"
+                aria-hidden="true"
+            />
             <ParticleField className="-z-10 opacity-70" />
             <div
                 className="absolute top-1/3 -left-40 -z-10 h-96 w-96 rounded-full bg-violet-700/10 blur-3xl"
@@ -157,7 +169,10 @@ export function Hero() {
 
                         <Reveal delay={320}>
                             <div className="mt-9 flex flex-wrap items-center gap-3">
-                                <a href="#work" className="pf-btn pf-btn-primary">
+                                <a
+                                    href="#work"
+                                    className="pf-btn pf-btn-primary"
+                                >
                                     Explore my work
                                     <ArrowDown className="h-4 w-4" />
                                 </a>
@@ -173,13 +188,13 @@ export function Hero() {
                         </Reveal>
 
                         <Reveal delay={400}>
-                            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-slate-500">
+                            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-slate-400">
                                 <span className="inline-flex items-center gap-1.5">
-                                    <MapPin className="h-3.5 w-3.5 text-slate-600" />
+                                    <MapPin className="h-3.5 w-3.5 text-slate-400" />
                                     {profile.location}
                                 </span>
                                 <span className="inline-flex items-center gap-1.5">
-                                    <Building2 className="h-3.5 w-3.5 text-slate-600" />
+                                    <Building2 className="h-3.5 w-3.5 text-slate-400" />
                                     Building at {profile.currentCompany}
                                 </span>
                             </div>
@@ -195,16 +210,19 @@ export function Hero() {
                     <div className="flex items-center justify-between border-t border-white/5 pt-6">
                         <a
                             href="#about"
-                            className="group inline-flex items-center gap-3 font-mono text-[10px] tracking-[0.24em] text-slate-500 uppercase transition hover:text-cyan-200"
+                            className="group inline-flex items-center gap-3 font-mono text-[10px] tracking-[0.24em] text-slate-400 uppercase transition hover:text-cyan-200"
                         >
                             <span className="grid h-8 w-5 place-items-start rounded-full border border-slate-700 p-1">
                                 <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-cyan-300" />
                             </span>
                             Scroll to explore
                         </a>
-                        <div className="flex items-center gap-6 font-mono text-[10px] tracking-[0.18em] text-slate-600 uppercase">
+                        <div className="flex items-center gap-6 font-mono text-[10px] tracking-[0.18em] text-slate-400 uppercase">
                             {heroStats.slice(1).map((stat) => (
-                                <span key={stat.label} className="hidden xl:inline">
+                                <span
+                                    key={stat.label}
+                                    className="hidden xl:inline"
+                                >
                                     {stat.value.toLocaleString('en-US')}
                                     {stat.suffix} {stat.label}
                                 </span>

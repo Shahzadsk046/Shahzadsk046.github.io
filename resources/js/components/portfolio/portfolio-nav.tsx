@@ -15,7 +15,9 @@ export function PortfolioNav() {
             const max = root.scrollHeight - root.clientHeight;
 
             setScrolled(window.scrollY > 18);
-            setProgress(max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0);
+            setProgress(
+                max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0,
+            );
         };
 
         handleScroll();
@@ -30,7 +32,10 @@ export function PortfolioNav() {
             .map((id) => document.getElementById(id))
             .filter((element): element is HTMLElement => element !== null);
 
-        if (sections.length === 0 || typeof IntersectionObserver === 'undefined') {
+        if (
+            sections.length === 0 ||
+            typeof IntersectionObserver === 'undefined'
+        ) {
             return;
         }
 
@@ -74,7 +79,7 @@ export function PortfolioNav() {
                             <span className="font-display text-sm font-semibold tracking-wide text-slate-100">
                                 {profile.name}
                             </span>
-                            <span className="mt-1 font-mono text-[9px] tracking-[0.22em] text-slate-500 uppercase">
+                            <span className="mt-1 font-mono text-[9px] tracking-[0.22em] text-slate-400 uppercase">
                                 {profile.role}
                             </span>
                         </span>
@@ -99,7 +104,7 @@ export function PortfolioNav() {
                         <a
                             href={profile.resume}
                             download
-                            className="pf-btn pf-btn-ghost hidden !px-4 !py-2 text-xs sm:inline-flex"
+                            className="pf-btn pf-btn-ghost hidden px-4! py-2! text-xs sm:inline-flex"
                         >
                             <Download className="h-3.5 w-3.5" />
                             Resume
@@ -112,7 +117,11 @@ export function PortfolioNav() {
                             aria-controls="mobile-nav"
                             aria-label={open ? 'Close menu' : 'Open menu'}
                         >
-                            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+                            {open ? (
+                                <X className="h-5 w-5" />
+                            ) : (
+                                <Menu className="h-5 w-5" />
+                            )}
                         </button>
                     </div>
                 </nav>

@@ -75,7 +75,7 @@ export function Lightbox({
                             <p className="truncate text-sm font-semibold text-slate-100">
                                 {title}
                             </p>
-                            <p className="font-mono text-[11px] text-slate-500">
+                            <p className="font-mono text-[11px] text-slate-400">
                                 screenshot {index + 1} / {total}
                             </p>
                         </div>
@@ -105,7 +105,9 @@ export function Lightbox({
                             <button
                                 type="button"
                                 onClick={() =>
-                                    setIndex((value) => (value - 1 + total) % total)
+                                    setIndex(
+                                        (value) => (value - 1 + total) % total,
+                                    )
                                 }
                                 className="absolute top-1/2 left-3 z-10 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full border border-white/15 bg-black/60 text-slate-200 backdrop-blur transition hover:border-cyan-400/50 hover:text-white"
                                 aria-label="Previous screenshot"
@@ -114,7 +116,9 @@ export function Lightbox({
                             </button>
                             <button
                                 type="button"
-                                onClick={() => setIndex((value) => (value + 1) % total)}
+                                onClick={() =>
+                                    setIndex((value) => (value + 1) % total)
+                                }
                                 className="absolute top-1/2 right-3 z-10 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full border border-white/15 bg-black/60 text-slate-200 backdrop-blur transition hover:border-cyan-400/50 hover:text-white"
                                 aria-label="Next screenshot"
                             >

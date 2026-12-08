@@ -4,7 +4,7 @@ export type ProjectImage = {
     alt: string;
 };
 
-export type Accent = 'cyan' | 'violet' | 'pink';
+export type Accent = 'cyan' | 'violet' | 'pink' | 'lime';
 
 export type Project = {
     id: string;
@@ -58,8 +58,8 @@ export type Education = {
 };
 
 const image = (name: string, alt: string): ProjectImage => ({
-    thumb: `/images/projects/thumbs/${name}.jpg`,
-    full: `/images/projects/full/${name}.jpg`,
+    thumb: `images/projects/thumbs/${name}.jpg`,
+    full: `images/projects/full/${name}.jpg`,
     alt,
 });
 
@@ -75,7 +75,7 @@ export const profile = {
     phone: '+92 302 2907313',
     phoneHref: '+923022907313',
     whatsapp: '923022907313',
-    resume: '/shehzad-khan-resume.pdf',
+    resume: 'shehzad-khan-resume.pdf',
     availability: 'Available for select projects',
     currentCompany: 'Nature Tech (Pvt) Ltd.',
 };
@@ -285,7 +285,10 @@ export const featuredProjects: Project[] = [
         images: [
             image('crm-dashboard', 'NatureTech CRM main dashboard'),
             image('crm-hr', 'NatureTech CRM HR dashboard'),
-            image('crm-kanban', 'NatureTech CRM project management Kanban board'),
+            image(
+                'crm-kanban',
+                'NatureTech CRM project management Kanban board',
+            ),
         ],
         url: 'https://crm.naturetech.ltd/',
         accent: 'violet',
@@ -375,7 +378,13 @@ export const moreProjects: MoreProject[] = [
             '689 permission definitions',
             '23 modules · 166 controllers',
         ],
-        stack: ['NestJS 11', 'Prisma 6', 'PostgreSQL', 'Next.js 16', 'Socket.IO'],
+        stack: [
+            'NestJS 11',
+            'Prisma 6',
+            'PostgreSQL',
+            'Next.js 16',
+            'Socket.IO',
+        ],
         icon: 'erp',
         accent: 'violet',
     },
@@ -421,7 +430,14 @@ export const experiences: Experience[] = [
             'Built event-driven accounting and ledger posting, inventory, manufacturing and payroll workflows across ERP and POS.',
             'Shipped real-time features with WebSockets and queues, PWAs, bulk Excel pipelines and payment / SMS / WhatsApp integrations.',
         ],
-        stack: ['Laravel 13', 'Next.js 16', 'NestJS', 'MySQL', 'Redis', 'Docker'],
+        stack: [
+            'Laravel 13',
+            'Next.js 16',
+            'NestJS',
+            'MySQL',
+            'Redis',
+            'Docker',
+        ],
     },
     {
         role: 'Full Stack Developer',

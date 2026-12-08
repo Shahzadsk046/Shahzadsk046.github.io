@@ -82,12 +82,14 @@ function FeaturedProject({
                             type="button"
                             onClick={() => onOpen(project, active)}
                             className="pf-shot group relative block w-full cursor-zoom-in overflow-hidden rounded-2xl text-left"
-                            aria-label={`Open ${project.name} screenshots`}
+                            aria-label={`View screens — ${project.name}`}
                         >
                             <BrowserFrame
                                 src={image.thumb}
                                 alt={image.alt}
-                                url={project.url.replace('https://', '').replace(/\/$/, '')}
+                                url={project.url
+                                    .replace('https://', '')
+                                    .replace(/\/$/, '')}
                                 imageClassName="aspect-[16/10] object-cover object-top"
                             />
                             <span className="pointer-events-none absolute inset-0 flex items-center justify-center bg-[#03040a]/0 transition-colors duration-300 group-hover:bg-[#03040a]/45">
@@ -130,7 +132,7 @@ function FeaturedProject({
 
             <Reveal delay={120}>
                 <div>
-                    <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.26em] text-slate-600 uppercase">
+                    <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.26em] text-slate-400 uppercase">
                         <span className={accent.text}>{project.index}</span>
                         <span className="h-px w-8 bg-gradient-to-r from-white/25 to-transparent" />
                         <span>{project.year}</span>
@@ -155,7 +157,7 @@ function FeaturedProject({
                                 <p className="font-display text-lg font-semibold text-slate-100">
                                     {metric.value}
                                 </p>
-                                <p className="mt-0.5 font-mono text-[9px] tracking-[0.12em] text-slate-500 uppercase">
+                                <p className="mt-0.5 font-mono text-[9px] tracking-[0.12em] text-slate-400 uppercase">
                                     {metric.label}
                                 </p>
                             </div>
@@ -199,7 +201,7 @@ function FeaturedProject({
                         </span>
                         <ArrowUpRight
                             className={cn(
-                                'h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5',
+                                'h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5',
                                 accent.text,
                             )}
                         />
@@ -246,7 +248,10 @@ export function Work() {
                             project={project}
                             reverse={index % 2 === 1}
                             onOpen={(item, imageIndex) =>
-                                setLightbox({ project: item, index: imageIndex })
+                                setLightbox({
+                                    project: item,
+                                    index: imageIndex,
+                                })
                             }
                         />
                     ))}
@@ -261,9 +266,9 @@ export function Work() {
                                     Brand and corporate sites
                                 </h3>
                             </div>
-                            <p className="max-w-sm text-xs leading-6 text-slate-500">
-                                Responsive, fast and content-led websites shipped
-                                for companies and agencies.
+                            <p className="max-w-sm text-xs leading-6 text-slate-400">
+                                Responsive, fast and content-led websites
+                                shipped for companies and agencies.
                             </p>
                         </div>
                     </Reveal>
@@ -301,12 +306,12 @@ export function Work() {
                                                 </h4>
                                                 <ArrowUpRight
                                                     className={cn(
-                                                        'h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5',
+                                                        'h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5',
                                                         accent.text,
                                                     )}
                                                 />
                                             </div>
-                                            <p className="mt-1 font-mono text-[10px] tracking-[0.18em] text-slate-500 uppercase">
+                                            <p className="mt-1 font-mono text-[10px] tracking-[0.18em] text-slate-400 uppercase">
                                                 {project.category}
                                             </p>
                                             <p className="mt-3 text-xs leading-6 text-slate-400">
@@ -316,7 +321,7 @@ export function Work() {
                                                 {project.tags.map((tag) => (
                                                     <span
                                                         key={tag}
-                                                        className="pf-tag !text-[9px]"
+                                                        className="pf-tag text-[9px]!"
                                                     >
                                                         {tag}
                                                     </span>
@@ -339,7 +344,7 @@ export function Work() {
                                     More enterprise builds
                                 </h3>
                             </div>
-                            <p className="max-w-sm text-xs leading-6 text-slate-500">
+                            <p className="max-w-sm text-xs leading-6 text-slate-400">
                                 Internal platforms covered in the resume — ERP,
                                 accounting and cash-flow systems.
                             </p>
@@ -355,7 +360,7 @@ export function Work() {
                                 <Reveal key={project.name} delay={index * 90}>
                                     <div className="pf-panel pf-panel-hover group h-full rounded-2xl p-6">
                                         <div className="flex items-start justify-between">
-                                            <span className="pf-icon-box h-10 w-10 !rounded-lg">
+                                            <span className="pf-icon-box h-10 w-10 rounded-lg!">
                                                 <Icon
                                                     className={cn(
                                                         'h-4.5 w-4.5',
@@ -363,7 +368,7 @@ export function Work() {
                                                     )}
                                                 />
                                             </span>
-                                            <span className="font-mono text-[10px] text-slate-600">
+                                            <span className="font-mono text-[10px] text-slate-400">
                                                 0{index + 4}
                                             </span>
                                         </div>
@@ -379,12 +384,13 @@ export function Work() {
                                             {project.metrics.map((metric) => (
                                                 <li
                                                     key={metric}
-                                                    className="flex items-center gap-2 font-mono text-[10px] text-slate-500"
+                                                    className="flex items-center gap-2 font-mono text-[10px] text-slate-400"
                                                 >
                                                     <span
                                                         className="h-1 w-1 rounded-full"
                                                         style={{
-                                                            background: accent.dot,
+                                                            background:
+                                                                accent.dot,
                                                             boxShadow: `0 0 8px ${accent.dot}`,
                                                         }}
                                                     />
@@ -397,7 +403,7 @@ export function Work() {
                                             {project.stack.map((tech) => (
                                                 <span
                                                     key={tech}
-                                                    className="pf-tag !text-[9px]"
+                                                    className="pf-tag text-[9px]!"
                                                 >
                                                     {tech}
                                                 </span>

@@ -39,7 +39,10 @@ export function Experience() {
                                 delay={index * 70}
                                 className="relative pb-10 pl-8 last:pb-0"
                             >
-                                <span className="pf-timeline-dot" aria-hidden="true" />
+                                <span
+                                    className="pf-timeline-dot"
+                                    aria-hidden="true"
+                                />
 
                                 <div className="pf-panel pf-panel-hover rounded-xl p-5 sm:p-6">
                                     <div className="flex flex-wrap items-start justify-between gap-3">
@@ -60,7 +63,7 @@ export function Experience() {
                                                 {job.company}
                                             </p>
                                         </div>
-                                        <span className="font-mono text-[10px] tracking-[0.1em] whitespace-nowrap text-slate-500">
+                                        <span className="font-mono text-[10px] tracking-[0.1em] whitespace-nowrap text-slate-400">
                                             {job.period}
                                         </span>
                                     </div>
@@ -73,7 +76,7 @@ export function Experience() {
                                         {job.bullets.map((bullet) => (
                                             <li
                                                 key={bullet}
-                                                className="flex gap-2.5 text-xs leading-6 text-slate-500"
+                                                className="flex gap-2.5 text-xs leading-6 text-slate-400"
                                             >
                                                 <span className="mt-2.5 h-1 w-1 shrink-0 rounded-full bg-slate-600" />
                                                 {bullet}
@@ -86,9 +89,9 @@ export function Experience() {
                                             <span
                                                 key={tech}
                                                 className={cn(
-                                                    'pf-tag !text-[9px]',
+                                                    'pf-tag text-[9px]!',
                                                     job.current &&
-                                                        '!border-cyan-400/20 !bg-cyan-400/5 !text-cyan-200/80',
+                                                        'border-cyan-400/20! bg-cyan-400/5! text-cyan-200/80!',
                                                 )}
                                             >
                                                 {tech}
@@ -104,14 +107,14 @@ export function Experience() {
                         <Reveal>
                             <div className="pf-panel rounded-2xl p-6">
                                 <div className="flex items-center gap-3">
-                                    <span className="pf-icon-box h-10 w-10 !rounded-lg">
+                                    <span className="pf-icon-box h-10 w-10 rounded-lg!">
                                         <GraduationCap className="h-4.5 w-4.5" />
                                     </span>
                                     <div>
                                         <p className="font-display text-sm font-semibold text-slate-100">
                                             Education
                                         </p>
-                                        <p className="font-mono text-[9px] tracking-[0.18em] text-slate-500 uppercase">
+                                        <p className="font-mono text-[9px] tracking-[0.18em] text-slate-400 uppercase">
                                             Karachi, Pakistan
                                         </p>
                                     </div>
@@ -126,10 +129,10 @@ export function Experience() {
                                             <p className="text-sm font-medium text-slate-200">
                                                 {item.degree}
                                             </p>
-                                            <p className="mt-1 text-xs text-slate-500">
+                                            <p className="mt-1 text-xs text-slate-400">
                                                 {item.school}
                                             </p>
-                                            <p className="mt-1 font-mono text-[10px] text-slate-600">
+                                            <p className="mt-1 font-mono text-[10px] text-slate-400">
                                                 {item.period}
                                             </p>
                                         </div>
@@ -141,28 +144,28 @@ export function Experience() {
                         <Reveal delay={100}>
                             <div className="pf-panel rounded-2xl p-6">
                                 <div className="flex items-center gap-3">
-                                    <span className="pf-icon-box h-10 w-10 !rounded-lg">
+                                    <span className="pf-icon-box h-10 w-10 rounded-lg!">
                                         <MapPin className="h-4.5 w-4.5" />
                                     </span>
                                     <div>
                                         <p className="font-display text-sm font-semibold text-slate-100">
                                             Based in Karachi
                                         </p>
-                                        <p className="font-mono text-[9px] tracking-[0.18em] text-slate-500 uppercase">
+                                        <p className="font-mono text-[9px] tracking-[0.18em] text-slate-400 uppercase">
                                             Pakistan · UTC+5
                                         </p>
                                     </div>
                                 </div>
-                                <p className="mt-4 text-xs leading-6 text-slate-500">
+                                <p className="mt-4 text-xs leading-6 text-slate-400">
                                     Comfortable working remote with distributed
                                     teams, and on-site with product, design and
                                     operations stakeholders.
                                 </p>
                                 <div className="mt-4 flex flex-wrap gap-1.5">
-                                    <span className="pf-tag !text-[9px]">
+                                    <span className="pf-tag text-[9px]!">
                                         Remote-first
                                     </span>
-                                    <span className="pf-tag !text-[9px]">
+                                    <span className="pf-tag text-[9px]!">
                                         English · Urdu
                                     </span>
                                 </div>
